@@ -1,0 +1,14 @@
+Dear Hiring Manager,
+
+I am excited to apply for the {{ROLE}} position at {{COMPANY}}. As a backend-focused software engineer with {{YEARS}} years of experience building scalable systems in Node.js, Python, and cloud infrastructure, I am confident I can contribute meaningfully to your team from day one.
+
+{{CUSTOM_PARAGRAPH}}
+
+I am particularly drawn to {{COMPANY}} because of its focus on {{COMPANY_VALUE}}. My experience with distributed systems and API design aligns well with the technical challenges described in this role.
+
+I would welcome the opportunity to discuss how my background and skills can benefit {{COMPANY}}. Thank you for your consideration.
+
+Best regards,
+{{FIRST_NAME}} {{LAST_NAME}}
+{{EMAIL}} | {{PHONE}}
+{{LINKEDIN}}

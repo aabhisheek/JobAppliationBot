@@ -1,0 +1,68 @@
+{
+  "first_name": "Abhishek",
+  "last_name": "Anand",
+  "email": "abhishek@email.com",
+  "phone": "9999999999",
+  "linkedin": "https://linkedin.com/in/abhishek",
+  "github": "https://github.com/abhishek",
+  "portfolio": "https://abhishek.dev",
+  "location": "San Francisco, CA",
+  "city": "San Francisco",
+  "state": "CA",
+  "zip": "94105",
+  "country": "United States",
+
+  "work_authorization": "Yes",
+  "require_sponsorship": "No",
+  "experience_years": "3",
+  "current_title": "Software Development Engineer",
+  "desired_role": "Software Development Engineer (SDE)",
+  "desired_salary": "160000",
+
+  "summary": "Backend-focused Software Development Engineer with 3 years of experience building scalable distributed systems and APIs using Node.js, Python, and React. Strong background in cloud infrastructure (AWS), databases (PostgreSQL, MongoDB), and DevOps (Docker, Kubernetes). Passionate about clean architecture, system design, and building products that ship fast.",
+
+  "skills": [
+    "Node.js", "TypeScript", "Python", "React", "Next.js",
+    "PostgreSQL", "MongoDB", "Redis",
+    "AWS", "GCP", "Docker", "Kubernetes", "Terraform",
+    "REST APIs", "GraphQL", "gRPC",
+    "System Design", "Microservices", "CI/CD"
+  ],
+
+  "education": {
+    "degree": "Bachelor of Science in Computer Science",
+    "school": "University of California, Berkeley",
+    "graduation_year": "2022",
+    "gpa": "3.8"
+  },
+
+  "experience": [
+    {
+      "company": "Tech Startup Inc.",
+      "title": "Software Development Engineer",
+      "start": "2022-06",
+      "end": "Present",
+      "description": "Built high-throughput REST APIs serving 10M+ requests/day using Node.js and PostgreSQL. Led migration from monolith to microservices architecture, reducing deployment time by 60%. Designed real-time event pipeline using Kafka and Redis."
+    },
+    {
+      "company": "Google",
+      "title": "Software Engineering Intern",
+      "start": "2021-05",
+      "end": "2021-08",
+      "description": "Worked on Google Cloud Storage team. Implemented a distributed rate-limiting service in Go. Improved data pipeline performance by 40% through query optimization."
+    }
+  ],
+
+  "veteran_status": "I am not a veteran",
+  "disability_status": "I don't wish to answer",
+  "gender": "Male",
+  "ethnicity": "Asian",
+  "race": "Asian",
+
+  "willing_to_relocate": "Yes",
+  "remote_preference": "Remote or Hybrid",
+
+  "cover_letter_style": "concise",
+
+  "resume_path": "./resume.pdf"
+}
